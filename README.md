@@ -27,12 +27,9 @@ Atualmente, atuo no desenvolvimento de **APIs REST**, **arquitetura de banco de 
 
 ---
 ### 📊 GitHub Stats
-
 <p align="left">
-  <!-- <img height="160em" src="https://github-readme-stats.vercel.app/api?username=oPompeii&show_icons=true&theme=tokyonight"/> -->
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=opompeii&layout=compact&custom_title=Tecnologias&langs_count=9&theme=react"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oPompeii&layout=compact&langs_count=8&theme=react"/>
 </p>
-
 ---
 
 ### 📫 Vamos nos conectar?
