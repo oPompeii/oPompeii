@@ -27,7 +27,13 @@ Atualmente, atuo no desenvolvimento de **APIs REST**, **arquitetura de banco de 
 
 ---
 ### 📊 GitHub Stats
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oPompeii&theme=github_dark)
+<td width="50%" align="center">
+  <h4>Most Used Languages</h4>
+  <img 
+    src="https://github-readme-stats-two-beta-28.vercel.app/api/top-langs/?username=oPompeii&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=ffffff&langs_count=8"
+    alt="Top Languages"
+  />
+</td>
 ---
 
 ### 📫 Vamos nos conectar?
