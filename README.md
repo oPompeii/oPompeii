@@ -2,7 +2,7 @@
   <img src="Banner.png" alt="Banner" style="width:100%; height:auto"/>
 </a>
 
-# Olá, eu sou o Matheus Pompei! 👋
+# Olá, eu sou o Matheus Pompei! 
 
 **`Back-End Developer`**
 
