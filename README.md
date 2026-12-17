@@ -38,10 +38,12 @@ Atualmente, atuo no desenvolvimento de **APIs REST**, **arquitetura de banco de 
 
 ### 📫 Vamos nos conectar?
 
-<div>
-  <a href="https://www.linkedin.com/in/matheus-pompei-8647b0284/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-pompei/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
   </a>
-  <a href="https://matheus-devs.vercel.app" target="_blank">
-        <img src="https://img.shields.io/badge/Visualizar%20Currículo%20Web-FF5733?style=for-the-badge&logo=react&logoColor=white&labelColor=313131" alt="Currículo Web"/>
-</div>
+  &nbsp;
+  <a href="https://matheus-devs.vercel.app">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Web-181717?style=for-the-badge&logo=vercel&logoColor=white" alt="Currículo Web"/>
+  </a>
+</p>
